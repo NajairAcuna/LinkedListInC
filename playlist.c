@@ -53,12 +53,15 @@ int main(){
         //Track 3: 90 seconds
         printf("Track %d: %d seconds\n", current->trackNumber, current->durationSeconds);
         
-        //Should print the sum of the tracks' duration
-        //Total: 360 seconds
+        
         totalSeconds += current->durationSeconds;
-        printf("Total: %d seconds\n", totalSeconds);
+
         
 
     }
+
+    //Should print the sum of the tracks' duration
+    //Total: 360 seconds
+    printf("Total: %d seconds\n", totalSeconds);
     
 }
